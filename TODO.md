@@ -92,3 +92,4 @@ to date at the end of every milestone.
   reads after a Safe Current fallback.
 - Whether the charger accepts a new Modbus connection right after Gladys
   closed one (single client).
+- 2026-12-08 — Logo: permitted; header logo of https://www.mennekes.org (logo.svg, saved as is, white card); https://www.mennekes.org/terms-and-conditions/ only has a general copyright clause, no logo rule; holder read on https://www.mennekes.org/imprint/: MENNEKES Elektrotechnik GmbH & Co. KG.

@@ -63,3 +63,5 @@ Points", protocol 1.5; the PublicInfo page and the read batches from
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE).
+
+MENNEKES and its logo are trademarks of MENNEKES Elektrotechnik GmbH & Co. KG.

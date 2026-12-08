@@ -181,3 +181,5 @@ de série et son modèle, les pauses pas encore vues appliquées, le rythme de
 lecture tant qu’une limite sous le Safe Current est réglée, la garde du
 compteur d’énergie et le courant que « Reprendre » réécrit. Aucun mot de
 passe, aucune donnée personnelle.
+
+MENNEKES et son logo sont des marques de MENNEKES Elektrotechnik GmbH & Co. KG.

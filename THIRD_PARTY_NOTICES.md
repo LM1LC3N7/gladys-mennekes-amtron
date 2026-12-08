@@ -72,3 +72,5 @@ the structure of `src/app.js`, `src/publisher.js`, commit 718b315), and
 Apache License 2.0 (the `LICENSE` of this repository). The guard of the
 energy index is taken as is (its tariff check left out, its constants
 changed); the Modbus TCP session as is; the app adapted to the charger.
+
+MENNEKES and its logo are trademarks of MENNEKES Elektrotechnik GmbH & Co. KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by MENNEKES Elektrotechnik GmbH & Co. KG.

@@ -170,3 +170,5 @@ time of the last read, the charger of the last read, its serial number and
 model, the pauses not seen applied, the pace of reads while a limit below the
 Safe Current is set, the guard of the energy meter and the current "Resume"
 sets again. No password, no personal data.
+
+MENNEKES and its logo are trademarks of MENNEKES Elektrotechnik GmbH & Co. KG.
